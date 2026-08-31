@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Alejandro González Zapico — software engineering, applied machine learning, industrial data systems and developer tooling." />
+  <meta name="theme-color" content="#0b1020" />
+  <title>Alejandro González Zapico — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <span class="brand-mark">AG</span>
+      <span>Alejandro González</span>
+    </a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#focus">Focus</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Software Engineer · Applied ML · Systems</p>
+        <h1>Building practical software for <span>data-heavy</span> and <span>technical</span> problems.</h1>
+        <p class="hero-lead">
+          I am Alejandro González Zapico, a Computer Engineering graduate from the University of Oviedo.
+          My work spans applied machine learning, industrial data, developer tooling, desktop software,
+          self-hosted infrastructure and reliable backend systems.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore projects</a>
+          <a class="button secondary" href="https://github.com/Alejandro-GZ" target="_blank" rel="noreferrer">GitHub · Personal</a>
+          <a class="button ghost" href="https://github.com/uo297394" target="_blank" rel="noreferrer">GitHub · University</a>
+        </div>
+      </div>
+
+      <aside class="hero-card reveal" aria-label="Profile snapshot">
+        <div class="terminal-bar">
+          <span></span><span></span><span></span>
+          <small>profile.json</small>
+        </div>
+        <pre><code>{
+  "name": "Alejandro González Zapico",
+  "focus": [
+    "software engineering",
+    "applied machine learning",
+    "industrial data systems"
+  ],
+  "principles": [
+    "simple architecture",
+    "observable systems",
+    "reproducible experiments"
+  ]
+}</code></pre>
+      </aside>
+    </section>
+
+    <section id="about" class="section shell">
+      <div class="section-heading reveal">
+        <p class="eyebrow">About</p>
+        <h2>Engineering across the stack.</h2>
+      </div>
+      <div class="about-grid">
+        <article class="glass-card reveal">
+          <span class="card-index">01</span>
+          <h3>Software & platforms</h3>
+          <p>I enjoy turning infrastructure and product ideas into maintainable systems: APIs, orchestration, desktop software, automation and developer-facing tooling.</p>
+        </article>
+        <article class="glass-card reveal">
+          <span class="card-index">02</span>
+          <h3>Machine learning</h3>
+          <p>My ML work is biased toward reproducibility and real constraints: anomaly detection, degradation modelling, operational modes, vibration analysis and experiment pipelines.</p>
+        </article>
+        <article class="glass-card reveal">
+          <span class="card-index">03</span>
+          <h3>Systems mindset</h3>
+          <p>I care about memory, latency, failure modes and deployment realities—not just whether a prototype works on a notebook or a development machine.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section shell">
+      <div class="section-heading split reveal">
+        <div>
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work and coursework.</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Project filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="personal">Personal</button>
+          <button class="filter" data-filter="ml">ML / Research</button>
+          <button class="filter" data-filter="university">University</button>
+        </div>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card featured reveal" data-category="personal">
+          <div class="project-topline"><span>Platform</span><span class="status public">Public</span></div>
+          <h3>JobDock</h3>
+          <p>A lightweight, self-hosted control plane for orchestrating containerized batch jobs across trusted Docker hosts, with a server, agents, builder, CLI and Python telemetry SDK.</p>
+          <div class="tags"><span>Go</span><span>Docker</span><span>Distributed systems</span><span>Python SDK</span></div>
+          <a class="project-link" href="https://github.com/Alejandro-GZ/JobDock" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
+        </article>
+
+        <article class="project-card reveal" data-category="personal">
+          <div class="project-topline"><span>Desktop</span><span class="status public">Public</span></div>
+          <h3>SmoothFolder</h3>
+          <p>An iOS-inspired folder experience for the Windows 11 desktop, built as a lightweight background application with native shell integration, live glass effects and multi-monitor support.</p>
+          <div class="tags"><span>C#</span><span>WPF</span><span>Win32</span><span>Windows 11</span></div>
+          <a class="project-link" href="https://github.com/Alejandro-GZ/SmoothFolder" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
+        </article>
+
+        <article class="project-card reveal" data-category="personal">
+          <div class="project-topline"><span>Developer tool</span><span class="status public">Public</span></div>
+          <h3>T8ApiCliente</h3>
+          <p>A Python command-line client for working with T8 industrial monitoring APIs, including waveform and spectrum retrieval, plotting and local FFT-based spectrum computation.</p>
+          <div class="tags"><span>Python</span><span>CLI</span><span>APIs</span><span>Signal processing</span></div>
+          <a class="project-link" href="https://github.com/Alejandro-GZ/T8ApiCliente" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
+        </article>
+
+        <article class="project-card featured reveal" data-category="ml">
+          <div class="project-topline"><span>Final Degree Project</span><span class="status public">Public</span></div>
+          <h3>Anomaly Detection & Degradation — N-CMAPSS</h3>
+          <p>A reproducible research pipeline for turbofan degradation analysis using variational representation learning, supervised tokenization, anomaly detection and causal RUL estimation.</p>
+          <div class="tags"><span>TensorFlow</span><span>VAE</span><span>RUL</span><span>PostgreSQL</span></div>
+          <a class="project-link" href="https://github.com/uo297394/DeteccionAnomaliasTFG" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
+        </article>
+
+        <article class="project-card reveal" data-category="ml">
+          <div class="project-topline"><span>Applied ML</span><span class="status private">Private</span></div>
+          <h3>OperModes</h3>
+          <p>An Automatic Mode Identification architecture for discovering operational modes from parameter tables with incremental preprocessing, optional PCA, BIRCH clustering and lightweight runtime prototypes.</p>
+          <div class="tags"><span>Python</span><span>PCA</span><span>BIRCH</span><span>Edge ML</span></div>
+          <span class="project-link muted">Private repository</span>
+        </article>
+
+        <article class="project-card reveal" data-category="ml">
+          <div class="project-topline"><span>Signal analysis</span><span class="status private">Private</span></div>
+          <h3>HarmonicFinder</h3>
+          <p>Experimental tooling around harmonic-family detection and vibration analysis, focused on extracting useful structure from industrial spectra and validating signal-processing heuristics.</p>
+          <div class="tags"><span>Signal processing</span><span>Vibrations</span><span>ML tooling</span></div>
+          <span class="project-link muted">Private repository</span>
+        </article>
+
+        <article class="project-card reveal" data-category="ml">
+          <div class="project-topline"><span>Experiments</span><span class="status private">Private</span></div>
+          <h3>ML Experiments & Kaggle</h3>
+          <p>A private collection of machine-learning exercises, notebooks, datasets and model iterations used to explore modelling approaches and competition-style workflows.</p>
+          <div class="tags"><span>Python</span><span>Notebooks</span><span>Kaggle</span><span>Deep learning</span></div>
+          <span class="project-link muted">Private repository</span>
+        </article>
+
+        <article class="project-card reveal" data-category="university">
+          <div class="project-topline"><span>Web Engineering</span><span class="status public">Public</span></div>
+          <h3>TECWEB</h3>
+          <p>University web-engineering work based on Jakarta EE and WildFly, covering persistence, JSF-based web development, Maven builds and integration testing with Arquillian.</p>
+          <div class="tags"><span>Java</span><span>Jakarta EE</span><span>WildFly</span><span>Maven</span></div>
+          <a class="project-link" href="https://github.com/uo297394/TECWEB" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
+        </article>
+
+        <article class="project-card reveal" data-category="university">
+          <div class="project-topline"><span>Software Engineering</span><span class="status public">Public</span></div>
+          <h3>SI2024</h3>
+          <p>Coursework around software engineering and automated testing with Java, JDBC, Swing/MVC, Maven, JUnit, CI and code-quality/reporting workflows.</p>
+          <div class="tags"><span>Java</span><span>JUnit</span><span>JDBC</span><span>CI</span></div>
+          <a class="project-link" href="https://github.com/uo297394/SI2024-PL32-PA-UO297394" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
+        </article>
+
+        <article class="project-card reveal" data-category="university">
+          <div class="project-topline"><span>Mobile</span><span class="status public">Public</span></div>
+          <h3>IS2025 · P7</h3>
+          <p>An Android/Gradle university project developed as part of Information Systems coursework, structured as a native mobile application.</p>
+          <div class="tags"><span>Android</span><span>Gradle</span><span>Kotlin ecosystem</span></div>
+          <a class="project-link" href="https://github.com/uo297394/is2025_P7" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
+        </article>
+
+        <article class="project-card reveal" data-category="personal">
+          <div class="project-topline"><span>Sandbox</span><span class="status private">Private</span></div>
+          <h3>RepositorioPruebas</h3>
+          <p>A private sandbox repository used for implementation tests, GitHub experiments and isolated proof-of-concept work.</p>
+          <div class="tags"><span>Prototyping</span><span>GitHub</span></div>
+          <span class="project-link muted">Private repository</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="focus" class="section shell">
+      <div class="focus-panel reveal">
+        <div>
+          <p class="eyebrow">Current direction</p>
+          <h2>I like projects where software meets real constraints.</h2>
+        </div>
+        <p>
+          The common thread across my work is building systems that have to operate beyond a demo:
+          constrained compute, noisy industrial data, deployment automation, measurable performance,
+          clear failure modes and tooling that other people can actually use.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <div>
+      <strong>Alejandro González Zapico</strong>
+      <span>Software Engineering · Applied ML · Systems</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/Alejandro-GZ" target="_blank" rel="noreferrer">Personal GitHub</a>
+      <a href="https://github.com/uo297394" target="_blank" rel="noreferrer">University GitHub</a>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
